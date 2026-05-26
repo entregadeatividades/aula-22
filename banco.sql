@@ -1,5 +1,3 @@
-CREATE DATABASE escola_react_node;
-
 USE escola_react_node;
 
 CREATE TABLE alunos (
